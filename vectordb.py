@@ -21,13 +21,13 @@ def run():
         print("embeddings file is empty. No data to store in Qdrant.")
         return
 
-    # نعرف طول الـ vector تلقائياً من أول عنصر
+    # The vector size is determined by the length of the embedding of the first item
     vector_size = len(items[0]["embedding"])
 
-    # تشغيل Qdrant محلياً في فولدر على الهارد من غير سيرفر
+    # Run Qdrant locally in a folder on the hard drive without a server
     client = QdrantClient(path=QDRANT_PATH)
 
-    # لو الـ collection موجودة قبل كده، نشيلها ونعملها من جديد عشان نتجنب التكرار وقت التجربة
+    # If the collection already exists, delete it and create a new one to avoid duplication during testing
     if client.collection_exists(COLLECTION_NAME):
         client.delete_collection(COLLECTION_NAME)
 
@@ -38,7 +38,7 @@ def run():
 
     points = []
     for item in items:
-        # Qdrant يفضل ID يكون UUID أو رقم صحيح؛ بنحفظ chunk_id الأصلي جوه payload
+        # Qdrant prefers IDs to be UUIDs or integers; we save the original chunk_id in the payload
         point_id = str(uuid.uuid4())
         payload = {
             "chunk_id": item.get("chunk_id"),
