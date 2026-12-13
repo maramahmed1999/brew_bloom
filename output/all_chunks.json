@@ -1,0 +1,226 @@
+[
+  {
+    "chunk_id": "company_profile_001_chunk_1",
+    "chunk_index": 1,
+    "document_id": "company_profile_001",
+    "document_type": "company_profile",
+    "content": "Brew & Bloom Company Profile\nDocument type: Company profile\nApplies to: All Brew & Bloom branches (Cairo, Giza)\nRelated documents: business_strategy.md (targets and KPIs), company_policies.md (operating rules)\nBrand Overview\nWho Brew & Bloom Is\nBrew & Bloom is a specialty coffee and botanical cafe brand.\nIt pairs carefully prepared coffee\nwith floral and botanical elements in calm, minimalist spaces where guests can slow down, work quietly or meet.\nBrand Concept\nBrew: Traceable specialty coffee, dialled in daily and served consistently.\nBloom: Edible florals, herbs and botanical ingredients in drinks, plus plants and seasonal flowers in the space.\nAtmosphere: Natural light, warm neutral materials, uncluttered tables and low-volume\nmusic.\nPromise: The same quality, price and welcome at every branch.\nOperating Footprint",
+    "token_count": 181
+  },
+  {
+    "chunk_id": "company_profile_001_chunk_2",
+    "chunk_index": 2,
+    "document_id": "company_profile_001",
+    "document_type": "company_profile",
+    "content": "Operating Footprint\n[Table Row] Branch name in sales data: Cairo | Role in the business: Flagship and higher-volume branch | Typical guest occasions: Commuters, remote workers, meetings\n[Table Row] Branch name in sales data: Giza | Role in the business: Neighbourhood growth branch | Typical guest occasions: Students, families, weekend visits\nBrew & Bloom currently operates two branches: Cairo and Giza.\nBoth branches use the same core menu, standard prices, recipes and policies.\nPrices and financial figures are in Egyptian pounds (EGP).\nVision Statement\nTo be Egypt's most loved botanical coffee house, known for dependable craft, calm spaces and growth that does not waste what it takes to make each cup.\nMission Statement\nEvery day, Brew & Bloom aims to:\nFor customers: Serve a well-made drink, promptly and warmly, in a space that feels restful.\nPage 1 of 3",
+    "token_count": 189
+  },
+  {
+    "chunk_id": "company_profile_001_chunk_3",
+    "chunk_index": 3,
+    "document_id": "company_profile_001",
+    "document_type": "company_profile",
+    "content": "Page 1 of 3\nFor baristas and staff: Provide clear standards, practical training and a respectful place to grow.\nFor local communities: Source locally where quality allows, reduce waste and be a considerate neighbour.\nCore Values\nCraft & Quality\nFollow the approved recipe, dose, yield and presentation for every drink.\nTaste and calibrate espresso at opening and whenever beans or conditions change.\nRemake any drink that does not meet the standard.\nConsistency\nDeliver the same product, price and service standard in Cairo and Giza.\nUse shared recipe cards, checklists and data definitions.\nHospitality\nGreet every guest promptly and listen before answering.\nResolve problems during the visit whenever possible.\nSustainability\nPrepare to expected demand, rotate stock and record every waste item.\nPrefer recyclable or compostable packaging and responsible suppliers.\nOperational Discipline\nComplete daily logs honestly and on time.\nAct on Amber and Red results within the deadlines in company_policies.md .",
+    "token_count": 198
+  },
+  {
+    "chunk_id": "company_profile_001_chunk_4",
+    "chunk_index": 4,
+    "document_id": "company_profile_001",
+    "document_type": "company_profile",
+    "content": "Act on Amber and Red results within the deadlines in company_policies.md .\nBase decisions on recorded data and note the reason for exceptions.\nProduct & Experience Highlights\nCore Espresso Classics\n[Table Row] Product: Latte | Standard price (EGP): 110 | Standard unit cost (EGP): 35 | Role in menu: Lead seller and main revenue driver\n[Table Row] Product: Americano | Standard price (EGP): 85 | Standard unit cost (EGP): 22 | Role in menu: Everyday staple with the higher margin percentage\nStandard unit cost is a planning estimate of ingredients and disposables per serving.\nIt excludes rent, labour and utilities.\nLatte and Americano are the two products with fixed volume benchmarks in\nbusiness_strategy.md .\nPage 2 of 3\nSignature Botanical Drinks\nRose Cardamom Latte\nLavender Honey Latte\nHibiscus Cold Brew Tonic\nOrange Blossom Flat White",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "company_profile_001_chunk_5",
+    "chunk_index": 5,
+    "document_id": "company_profile_001",
+    "document_type": "company_profile",
+    "content": "Orange Blossom Flat White\nSignature drinks express the brand concept.\nIn sales data, each is a separate product and is not counted as \"Latte\".\nSeasonal Items\nSpring: Jasmine and citrus drinks.\nSummer: Iced hibiscus, mint and cold brew drinks.\nAutumn: Date and cinnamon drinks.\nWinter: Spiced mocha and sahlab-inspired drinks.\nRamadan: A limited evening menu with adjusted preparation volumes.\nFood Pairings\nA short range of pastries, cakes and light bites supports the drinks menu without creating\nexcess perishable stock.\nService Experience Standards\nGreet guests within 30 seconds of arrival.\nServe espresso classics within 5 minutes and signature drinks within 7 minutes of payment.\nState allergens clearly, including milk, nuts and gluten.\nUse only food-grade edible flowers and botanicals in drinks and food.\nKeep tables, counter and restrooms clean on a scheduled checklist.\nPage 3 of 3",
+    "token_count": 194
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_1",
+    "chunk_index": 1,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Brew & Bloom Business Strategy\nDocument type: Strategy, targets and KPI definitions\nApplies to: All Brew & Bloom branches (Cairo, Giza)\nCycle: Current cycle, reviewed monthly and reset quarterly\nData source: monthly_sales.xlsx\nRelated documents: company_profile.md (menu and prices), company_policies.md\n(actions and escalation)\nStrategic Objectives (Current Cycle)\nObjective 1: Grow Revenue\nGrow monthly revenue by at least 3.0% month over month, for the company and for each branch.\nObjective 2: Protect Branch Profitability\nKeep core-product gross margin (Latte and Americano) at 69.0% or higher in each branch.\nObjective 3: Keep Customers Satisfied\nKeep Customer Rating at 4.2 out of 5.0 or higher for each branch and product.\nObjective 4: Reduce Waste\nKeep Waste Rate at 3.0% or lower for each branch and product.",
+    "token_count": 198
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_2",
+    "chunk_index": 2,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Keep Waste Rate at 3.0% or lower for each branch and product.\nTargets & Benchmarks\nStatus Definitions\nGreen: On target.\nContinue and monitor.\nAmber: Warning.\nBranch manager writes an action note.\nRed: Action required.\nFollow escalation in company_policies.md .\nNot assessed: Required data is missing.\nDo not estimate it or treat it as zero.\nCompare unrounded values with the thresholds, then round for display.\nPage 1 of 5\nTarget Thresholds Summary\n[Table Row] Metric: Revenue growth, month over month | Green: 3.0% or higher | Amber: 0.0% to below 3.0% | Red: Below 0.0% (decline)\n[Table Row] Metric: Core gross margin | Green: 69.0% or higher | Amber: 68.0% to below 69.0% | Red: Below 68.0%",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_3",
+    "chunk_index": 3,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Metric: Core gross margin | Green: 69.0% or higher | Amber: 68.0% to below 69.0% | Red: Below 68.0%\n[Table Row] Metric: Customer Rating (out of 5.0) | Green: 4.2 or higher | Amber: 4.0 to below 4.2 | Red: Below 4.0\n[Table Row] Metric: Waste Rate | Green: 3.0% or lower | Amber: Above 3.0% up to 5.0% | Red: Above 5.0%\n[Table Row] Metric: Units Sold attainment vs benchmark | Green: 100% or higher | Amber: 90% to below 100% | Red: Below 90%\nMonthly Revenue Growth Target\nRevenue target for a month = previous month's actual Revenue × 1.03.",
+    "token_count": 192
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_4",
+    "chunk_index": 4,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Revenue target for a month = previous month's actual Revenue × 1.03.\nCairo and Giza are each compared with their own previous month.\nBoth months must cover the same products and a full month of trading.\nThe first month in the data has no previous month, so growth is Not assessed.\nNote Ramadan, holidays or closures when explaining results; they do not change the\nrecorded status.\nUnits Sold Benchmarks (per branch per month)\n[Table Row] Branch: Cairo | Latte units: 2,400 | Americano units: 1,800 | Core total units: 4,200\n[Table Row] Branch: Giza | Latte units: 1,600 | Americano units: 1,200 | Core total units: 2,800\n[Table Row] Branch: Company | Latte units: 4,000 | Americano units: 3,000 | Core total units: 7,000",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_5",
+    "chunk_index": 5,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Branch: Company | Latte units: 4,000 | Americano units: 3,000 | Core total units: 7,000\nCore Revenue Reference at Standard Prices\n[Table Row] Branch: Cairo | Latte (EGP 110): EGP 264,000 | Americano (EGP 85): EGP 153,000 | Core revenue reference: EGP 417,000\n[Table Row] Branch: Giza | Latte (EGP 110): EGP 176,000 | Americano (EGP 85): EGP 102,000 | Core revenue reference: EGP 278,000\n[Table Row] Branch: Company | Latte (EGP 110): EGP 440,000 | Americano (EGP 85): EGP 255,000 | Core revenue reference: EGP 695,000\nThis reference covers Latte and Americano only.",
+    "token_count": 200
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_6",
+    "chunk_index": 6,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "This reference covers Latte and Americano only.\nIt is not a total branch revenue target and does not replace the 3.0% growth target.\nProduct Mix Goals\nLatte share of Latte + Americano units: 50% to 65% is Green; outside this range is Amber.\nSignature and seasonal share of all branch units: 20% or higher is Green; below\n20% is Amber.\nPage 2 of 5\nIf the data holds only Latte and Americano, the signature and seasonal share is Not assessed.\nWaste Thresholds\nWaste in sales data means wasted serving units (one discarded serving = one unit).\nWaste Rate decides the status.\nUnit ceilings below are monthly planning references\nat benchmark volume.\n[Table Row] Branch: Cairo | Core units benchmark: 4,200 | Monthly waste unit planning ceiling: 129 units",
+    "token_count": 180
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_7",
+    "chunk_index": 7,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Branch: Cairo | Core units benchmark: 4,200 | Monthly waste unit planning ceiling: 129 units\n[Table Row] Branch: Giza | Core units benchmark: 2,800 | Monthly waste unit planning ceiling: 86 units\nHow Waste Affects Gross Margin\nWasted servings add cost but no revenue.\n[Table Row] Product: Latte | Margin with no waste: 68.2% | Margin at 3.0% Waste Rate: 67.2% | Margin at 5.0% Waste Rate: 66.5%\n[Table Row] Product: Americano | Margin with no waste: 74.1% | Margin at 3.0% Waste Rate: 73.3% | Margin at 5.0% Waste Rate: 72.8%\nAt the benchmark mix and standard prices, core margin is about 70.4% with no waste,",
+    "token_count": 194
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_8",
+    "chunk_index": 8,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "At the benchmark mix and standard prices, core margin is about 70.4% with no waste,\n69.4% at 3.0% waste and 68.8% at 5.0% waste.\nThe 69.0% margin target applies to Latte and Americano combined.\nA Latte-only result below 69.0% is expected and is not a breach by itself.\nDiscounts reduce margin further.\nKey Performance Indicators (KPIs)\nRevenue\nDefinition: Sales value recorded for the period, net of discounts, in EGP.\nFormula: Sum of Revenue for the selected month, branch and product.\nGrowth formula: (Current month Revenue − Previous month Revenue) ÷ Previous\nmonth Revenue × 100.\nTarget: 3.0% or higher growth.\nAverage Unit Value\nDefinition: Average revenue earned per unit sold.\nFormula: Revenue ÷ Units Sold.\nUse: Detects discounting or pricing inconsistency.",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_9",
+    "chunk_index": 9,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Use: Detects discounting or pricing inconsistency.\nAssess each product separately.\nPage 3 of 5\n[Table Row] Product: Latte | Standard price: EGP 110 | Green: EGP 104.50 or higher | Amber: EGP 99.00 to below 104.50 | Red: Below EGP 99.00\n[Table Row] Product: Americano | Standard price: EGP 85 | Green: EGP 80.75 or higher | Amber: EGP 76.50 to below 80.75 | Red: Below EGP 76.50\nAverage Order Value (Revenue ÷ number of orders) is Not assessed unless order\ncounts are available.\nDo not substitute Units Sold for orders.\nCustomer Rating\nDefinition: Average guest rating on a 1.0 to 5.0 scale.\nFormula for combined rows: Sum of (Customer Rating × Units Sold) ÷ Sum of Units",
+    "token_count": 198
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_10",
+    "chunk_index": 10,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Formula for combined rows: Sum of (Customer Rating × Units Sold) ÷ Sum of Units\nSold, excluding rows with no rating.\nTarget: 4.2 or higher.\nBelow 4.0 is Red.\nWaste Units and Waste Rate\nWaste Units formula: Sum of Waste.\nWaste Rate formula: Waste Units ÷ (Units Sold + Waste Units) × 100.\nTarget: 3.0% or lower.\nAbove 5.0% is Red.\nCore Gross Margin\nFormula: (Revenue − [(Units Sold + Waste Units) × Standard unit cost]) ÷ Revenue × 100.\nStandard unit cost: Latte EGP 35; Americano EGP 22.\nCombined products: Add revenue and costs first, then calculate the percentage.\nTarget: 69.0% or higher.\nGoal Attainment %\nFor higher-is-better goals (Revenue, Units Sold, Customer Rating): Actual ÷ Target × 100.",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_11",
+    "chunk_index": 11,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "For higher-is-better goals (Revenue, Units Sold, Customer Rating): Actual ÷ Target × 100.\nFor lower-is-better goals (Waste Rate): Report actual against the ceiling and the gap\nin percentage points.\nDo not divide Actual by Target.\nStatus rule: Revenue, Customer Rating and Waste use their threshold bands above, not Goal Attainment %.\nOnly Units Sold status is decided by attainment.\nPrioritization & Trade-off Rules\nOrder of Priority When Metrics Conflict\n1.\nFood safety and allergen control.\n2.\nCustomer Rating.\n3.\nWaste Rate and gross margin.\n4.\nRevenue growth.\n5.\nUnits Sold and product mix.\nStrong performance on a lower priority never cancels a Red result on a higher one.\nPage 4 of 5\nTrade-off Scenarios",
+    "token_count": 163
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_12",
+    "chunk_index": 12,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Trade-off Scenarios\n[Table Row] Situation: Units Sold or Revenue up, Customer Rating below 4.0 | Management decision: Not a success. Pause promotions and upselling campaigns; fxi quality and service fri st.\n[Table Row] Situation: Units Sold or Revenue up, Waste Rate above 5.0% | Management decision: Do not push more volume. Correct preparation, batching and ordering fri st.\n[Table Row] Situation: Sales up, Customer Rating 4.0 to below 4.2 | Management decision: Keep normal selling; start no new promotion until the cause is addressed.\n[Table Row] Situation: Sales up, margin below 69.0% | Management decision: Check waste and discounts; withdraw unprofti able ofef rs.\n[Table Row] Situation: Sales down, Rating and Waste Green | Management decision: Targeted growth actions are allowed within the discount policy.",
+    "token_count": 188
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_13",
+    "chunk_index": 13,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Situation: Sales down, Rating and Waste Green | Management decision: Targeted growth actions are allowed within the discount policy.\n[Table Row] Situation: Waste Green, but stockouts occur | Management decision: Increase preparation or orders; low waste must not come from empty shelves.\n[Table Row] Situation: Company total Green, one branch Red | Management decision: Treat the branch as Red. Averages must not hide branch problems.\nOverall Branch Status\nRed: Any of Revenue growth, core margin, Customer Rating or Waste Rate is Red.\nAmber: No Red, but at least one of those four is Amber.\nGreen: All assessed metrics among those four are Green.\nUnits Sold, Average Unit Value and product mix explain results but do not set overall\nstatus.\nAlways list which metrics were Not assessed.\nPage 5 of 5",
+    "token_count": 172
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_1",
+    "chunk_index": 1,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Brew & Bloom Company Policies\nDocument type: Operating policies\nApplies to: All staff at Brew & Bloom branches (Cairo, Giza)\nRelated documents: company_profile.md (menu, prices, service standards),\nbusiness_strategy.md (targets, status bands and KPI formulas)\nSales & Pricing Policy\nStandard Pricing\nCairo and Giza charge the same standard prices: Latte EGP 110, Americano EGP 85.\nOnly the Operations Manager may change prices, in writing and for both branches.\nRecord every sale at the point of sale under the correct product name.\nPromotions and Discounts\nMaximum promotional discount on drinks: 15%.\nTotal discounts must not exceed 5% of a branch's monthly gross sales (sales before discounts).\nEvery promotion needs Operations Manager approval, an end date and a success\nmeasure.\nDiscounts do not stack.\nException: Food close to the end of its selling day may be reduced by up to 30% in the",
+    "token_count": 199
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_2",
+    "chunk_index": 2,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Exception: Food close to the end of its selling day may be reduced by up to 30% in the\nfinal two hours, if it is still safe to sell.\nDo not run or extend a promotion on a product or branch with a Red Customer Rating or Waste Rate.\nThe end-of-day food exception still applies.\nUpselling Guidelines\nOffer at most one relevant suggestion per order, such as a pastry or a seasonal drink.\nState the added price clearly and accept \"no\" without repeating the offer.\nDo not suggest items that are unavailable or unsuitable for a stated allergy.\nStockouts\nTell the guest before payment and offer a comparable alternative.\nLog the item, time and cause on the same day.\nA Latte or Americano stockout must be reported to the Branch Manager immediately.\nTwo or more stockouts of the same item in one week require a review of ordering levels.\nLow-Performing Items",
+    "token_count": 184
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_3",
+    "chunk_index": 3,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Low-Performing Items\nA core product is low-performing when its Units Sold attainment is below 90% of its branch benchmark.\nCheck availability, quality, rating and staff recommendation before offering a discount.\nReview a signature or seasonal item if its unit sales fall for two consecutive months.\nOptions are recipe adjustment, repositioning, smaller preparation volume or removal.\nLatte and Americano are not removed.\nPage 1 of 4\nCustomer Service Policy\nService Speed\nGreet guests within 30 seconds.\nServe espresso classics within 5 minutes and signature drinks within 7 minutes of\npayment.\nTarget: 90% of orders within these times.\nTell guests early if a delay is expected.\nComplaint Resolution and Remakes\nListen, apologise and act during the visit.\nRemake an incorrect or unsatisfactory drink once at no charge, without requiring proof.\nIf the guest is still unhappy, the Shift Lead may offer a replacement or refund.\nLog the discarded drink as waste.",
+    "token_count": 200
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_4",
+    "chunk_index": 4,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Log the discarded drink as waste.\nThe free remake is not counted as an extra unit sold.\nLog every complaint with date, branch, product, issue and resolution.\nIf the guest leaves contact details, the Branch Manager follows up within 24 hours.\nTreat any allergen or food safety complaint as an immediate escalation.\nRating Follow-up Triggers\n[Table Row] Customer Rating: 4.2 or higher | Status: Green | Required action: Share positive feedback with the team | Deadline: Monthly review\n[Table Row] Customer Rating: 4.0 to below 4.2 | Status: Amber | Required action: Branch Manager reviews comments, service times and recipes, then writes an action note | Deadline: Within 5 working days\n[Table Row] Customer Rating: Below 4.0 | Status: Red | Required action: Branch Manager starts a service recovery plan and informs the Operations Manager; weekly rating checks | Deadline: Within 48 hours",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_5",
+    "chunk_index": 5,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Customer Rating: Below 4.0 | Status: Red | Required action: Branch Manager starts a service recovery plan and informs the Operations Manager; weekly rating checks | Deadline: Within 48 hours\nThese triggers apply to branch averages and to individual products.\nStaff Hospitality Standards\nBe welcoming, calm and attentive; never argue with a guest.\nKnow the menu, ingredients and allergens.\nComplete recipe and service training before serving unsupervised.\nHold a short pre-shift briefing on stock, specials and open issues.\nSustainability & Waste Management Policy\nInventory Rotation\nUse FIFO (first in, first out).\nWhere expiry dates differ, use the earliest-expiring stock first.\nLabel opened and prepared items with preparation date, time and discard time.\nCheck milk, pastries, botanicals and prepared batches at opening and closing.\nNever use expired or unsafe stock to avoid recording waste.\nPage 2 of 4\nPreparation and Batching Limits",
+    "token_count": 192
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_6",
+    "chunk_index": 6,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Preparation and Batching Limits\nBase daily preparation on the average of the last four same weekdays, adjusted for known events.\nAllow no more than a 10% buffer above that forecast.\nPrepare in smaller batches through the day; do not prepare the full day's volume at opening.\nMake espresso drinks and steam milk to order.\nReduce preparation volumes during Ramadan daytime, holidays and unusual weather.\nDaily Waste Logging\nLog every discarded item on the day it happens: date, branch, product, quantity, reason\nand staff initials.\nWaste includes: remakes, preparation errors, expired or unsold prepared items and spoiled ingredients converted to serving equivalents.\nLogged separately, not as Waste: calibration shots and approved staff drinks.\nThe Shift Lead checks the log at closing; the Branch Manager reviews it weekly.\nActions When Waste Exceeds Targets\n[Table Row] Waste Rate: 3.0% or lower | Status: Green | Required actions: Maintain preparation and logging routines",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_7",
+    "chunk_index": 7,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Waste Rate: 3.0% or lower | Status: Green | Required actions: Maintain preparation and logging routines\n[Table Row] Waste Rate: Above 3.0% up to 5.0% | Status: Amber | Required actions: Identify the top two waste reasons, reduce batch sizes and check FIFO; review weekly\n[Table Row] Waste Rate: Above 5.0% | Status: Red | Required actions: All Amber actions, plus daily waste review, order adjustment, recipe refresher training and no new promotions on the afef cted product\nEco-friendly Packaging and Sourcing\nOffer ceramic cups and glassware for dine-in orders.\nPrefer recyclable or compostable takeaway packaging that local facilities can handle.\nProvide straws and extra disposables only on request.\nPrefer local suppliers for milk, herbs and edible flowers when quality and food safety are equal.\nBuy edible botanicals only from food-grade suppliers.",
+    "token_count": 196
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_8",
+    "chunk_index": 8,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Buy edible botanicals only from food-grade suppliers.\nSeparate recyclables; donate surplus food only where it is safe and lawful.\nPage 3 of 4\nGovernance & Escalation Rules\nRoles\n[Table Row] Role: Shift Lead | Responsibility: Daily logs, complaints, stockouts and closing checks\n[Table Row] Role: Branch Manager | Responsibility: Branch results, weekly reviews and action notes\n[Table Row] Role: Operations Manager | Responsibility: Cross-branch review, pricing, promotions and recovery plans\n[Table Row] Role: Leadership | Responsibility: Persistent or serious risks and strategy changes\nEscalation Levels\n[Table Row] Level: 1 | Trigger: Daily issue: complaint, stockout, unusual waste | Owner: Shift Lead | Response time: Same day\n[Table Row] Level: 2 | Trigger: Any Amber metric | Owner: Branch Manager | Response time: Action note within 5 working days",
+    "token_count": 194
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_9",
+    "chunk_index": 9,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Level: 2 | Trigger: Any Amber metric | Owner: Branch Manager | Response time: Action note within 5 working days\n[Table Row] Level: 2 | Trigger: Any single Red metric | Owner: Branch Manager, who informs Operations Manager | Response time: Within 48 hours\n[Table Row] Level: 3 | Trigger: Two or more Red metrics in one month, or a metric Red or Amber for two consecutive months | Owner: Operations Manager | Response time: Recovery plan within 5 working days\n[Table Row] Level: 4 | Trigger: The same metric Red for three consecutive months | Owner: Leadership | Response time: Review within 10 working days\n[Table Row] Level: 4 | Trigger: Food safety incident | Owner: Leadership, via Operations Manager | Response time: Immediately\nWhere more than one level applies, use the highest.",
+    "token_count": 185
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_10",
+    "chunk_index": 10,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Where more than one level applies, use the highest.\n\"Metric\" means Revenue growth, core margin, Customer Rating or Waste Rate.\nResponse times start when the result is reviewed or the incident is reported.\nMonthly Performance Review\nReview each branch by the 5th working day of the following month.\nCompare Revenue, Units Sold, Customer Rating and Waste with the targets in\nbusiness_strategy.md .\nRecord status, likely cause, action, owner and due date.\nSeparate what the data shows from suspected causes that still need checking.\nRecovery and Closure\nA recovery plan states the problem, baseline, target, actions, owner and review date.\nClose it when the affected metric is Green: for monthly metrics, in the next full month's results.\nIf it has not improved, revise the plan and escalate according to the table above.\nPage 4 of 4",
+    "token_count": 173
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "chunk_id": "company_policies_001_chunk_1",
+    "chunk_index": 1,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Brew & Bloom Company Policies\nDocument type: Operating policies\nApplies to: All staff at Brew & Bloom branches (Cairo, Giza)\nRelated documents: company_profile.md (menu, prices, service standards),\nbusiness_strategy.md (targets, status bands and KPI formulas)\nSales & Pricing Policy\nStandard Pricing\nCairo and Giza charge the same standard prices: Latte EGP 110, Americano EGP 85.\nOnly the Operations Manager may change prices, in writing and for both branches.\nRecord every sale at the point of sale under the correct product name.\nPromotions and Discounts\nMaximum promotional discount on drinks: 15%.\nTotal discounts must not exceed 5% of a branch's monthly gross sales (sales before discounts).\nEvery promotion needs Operations Manager approval, an end date and a success\nmeasure.\nDiscounts do not stack.\nException: Food close to the end of its selling day may be reduced by up to 30% in the",
+    "token_count": 199
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_2",
+    "chunk_index": 2,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Exception: Food close to the end of its selling day may be reduced by up to 30% in the\nfinal two hours, if it is still safe to sell.\nDo not run or extend a promotion on a product or branch with a Red Customer Rating or Waste Rate.\nThe end-of-day food exception still applies.\nUpselling Guidelines\nOffer at most one relevant suggestion per order, such as a pastry or a seasonal drink.\nState the added price clearly and accept \"no\" without repeating the offer.\nDo not suggest items that are unavailable or unsuitable for a stated allergy.\nStockouts\nTell the guest before payment and offer a comparable alternative.\nLog the item, time and cause on the same day.\nA Latte or Americano stockout must be reported to the Branch Manager immediately.\nTwo or more stockouts of the same item in one week require a review of ordering levels.\nLow-Performing Items",
+    "token_count": 184
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_3",
+    "chunk_index": 3,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Low-Performing Items\nA core product is low-performing when its Units Sold attainment is below 90% of its branch benchmark.\nCheck availability, quality, rating and staff recommendation before offering a discount.\nReview a signature or seasonal item if its unit sales fall for two consecutive months.\nOptions are recipe adjustment, repositioning, smaller preparation volume or removal.\nLatte and Americano are not removed.\nPage 1 of 4\nCustomer Service Policy\nService Speed\nGreet guests within 30 seconds.\nServe espresso classics within 5 minutes and signature drinks within 7 minutes of\npayment.\nTarget: 90% of orders within these times.\nTell guests early if a delay is expected.\nComplaint Resolution and Remakes\nListen, apologise and act during the visit.\nRemake an incorrect or unsatisfactory drink once at no charge, without requiring proof.\nIf the guest is still unhappy, the Shift Lead may offer a replacement or refund.\nLog the discarded drink as waste.",
+    "token_count": 200
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_4",
+    "chunk_index": 4,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Log the discarded drink as waste.\nThe free remake is not counted as an extra unit sold.\nLog every complaint with date, branch, product, issue and resolution.\nIf the guest leaves contact details, the Branch Manager follows up within 24 hours.\nTreat any allergen or food safety complaint as an immediate escalation.\nRating Follow-up Triggers\n[Table Row] Customer Rating: 4.2 or higher | Status: Green | Required action: Share positive feedback with the team | Deadline: Monthly review\n[Table Row] Customer Rating: 4.0 to below 4.2 | Status: Amber | Required action: Branch Manager reviews comments, service times and recipes, then writes an action note | Deadline: Within 5 working days\n[Table Row] Customer Rating: Below 4.0 | Status: Red | Required action: Branch Manager starts a service recovery plan and informs the Operations Manager; weekly rating checks | Deadline: Within 48 hours",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_5",
+    "chunk_index": 5,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Customer Rating: Below 4.0 | Status: Red | Required action: Branch Manager starts a service recovery plan and informs the Operations Manager; weekly rating checks | Deadline: Within 48 hours\nThese triggers apply to branch averages and to individual products.\nStaff Hospitality Standards\nBe welcoming, calm and attentive; never argue with a guest.\nKnow the menu, ingredients and allergens.\nComplete recipe and service training before serving unsupervised.\nHold a short pre-shift briefing on stock, specials and open issues.\nSustainability & Waste Management Policy\nInventory Rotation\nUse FIFO (first in, first out).\nWhere expiry dates differ, use the earliest-expiring stock first.\nLabel opened and prepared items with preparation date, time and discard time.\nCheck milk, pastries, botanicals and prepared batches at opening and closing.\nNever use expired or unsafe stock to avoid recording waste.\nPage 2 of 4\nPreparation and Batching Limits",
+    "token_count": 192
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_6",
+    "chunk_index": 6,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Preparation and Batching Limits\nBase daily preparation on the average of the last four same weekdays, adjusted for known events.\nAllow no more than a 10% buffer above that forecast.\nPrepare in smaller batches through the day; do not prepare the full day's volume at opening.\nMake espresso drinks and steam milk to order.\nReduce preparation volumes during Ramadan daytime, holidays and unusual weather.\nDaily Waste Logging\nLog every discarded item on the day it happens: date, branch, product, quantity, reason\nand staff initials.\nWaste includes: remakes, preparation errors, expired or unsold prepared items and spoiled ingredients converted to serving equivalents.\nLogged separately, not as Waste: calibration shots and approved staff drinks.\nThe Shift Lead checks the log at closing; the Branch Manager reviews it weekly.\nActions When Waste Exceeds Targets\n[Table Row] Waste Rate: 3.0% or lower | Status: Green | Required actions: Maintain preparation and logging routines",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_7",
+    "chunk_index": 7,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Waste Rate: 3.0% or lower | Status: Green | Required actions: Maintain preparation and logging routines\n[Table Row] Waste Rate: Above 3.0% up to 5.0% | Status: Amber | Required actions: Identify the top two waste reasons, reduce batch sizes and check FIFO; review weekly\n[Table Row] Waste Rate: Above 5.0% | Status: Red | Required actions: All Amber actions, plus daily waste review, order adjustment, recipe refresher training and no new promotions on the afef cted product\nEco-friendly Packaging and Sourcing\nOffer ceramic cups and glassware for dine-in orders.\nPrefer recyclable or compostable takeaway packaging that local facilities can handle.\nProvide straws and extra disposables only on request.\nPrefer local suppliers for milk, herbs and edible flowers when quality and food safety are equal.\nBuy edible botanicals only from food-grade suppliers.",
+    "token_count": 196
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_8",
+    "chunk_index": 8,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Buy edible botanicals only from food-grade suppliers.\nSeparate recyclables; donate surplus food only where it is safe and lawful.\nPage 3 of 4\nGovernance & Escalation Rules\nRoles\n[Table Row] Role: Shift Lead | Responsibility: Daily logs, complaints, stockouts and closing checks\n[Table Row] Role: Branch Manager | Responsibility: Branch results, weekly reviews and action notes\n[Table Row] Role: Operations Manager | Responsibility: Cross-branch review, pricing, promotions and recovery plans\n[Table Row] Role: Leadership | Responsibility: Persistent or serious risks and strategy changes\nEscalation Levels\n[Table Row] Level: 1 | Trigger: Daily issue: complaint, stockout, unusual waste | Owner: Shift Lead | Response time: Same day\n[Table Row] Level: 2 | Trigger: Any Amber metric | Owner: Branch Manager | Response time: Action note within 5 working days",
+    "token_count": 194
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_9",
+    "chunk_index": 9,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "[Table Row] Level: 2 | Trigger: Any Amber metric | Owner: Branch Manager | Response time: Action note within 5 working days\n[Table Row] Level: 2 | Trigger: Any single Red metric | Owner: Branch Manager, who informs Operations Manager | Response time: Within 48 hours\n[Table Row] Level: 3 | Trigger: Two or more Red metrics in one month, or a metric Red or Amber for two consecutive months | Owner: Operations Manager | Response time: Recovery plan within 5 working days\n[Table Row] Level: 4 | Trigger: The same metric Red for three consecutive months | Owner: Leadership | Response time: Review within 10 working days\n[Table Row] Level: 4 | Trigger: Food safety incident | Owner: Leadership, via Operations Manager | Response time: Immediately\nWhere more than one level applies, use the highest.",
+    "token_count": 185
+  },
+  {
+    "chunk_id": "company_policies_001_chunk_10",
+    "chunk_index": 10,
+    "document_id": "company_policies_001",
+    "document_type": "company_policies",
+    "content": "Where more than one level applies, use the highest.\n\"Metric\" means Revenue growth, core margin, Customer Rating or Waste Rate.\nResponse times start when the result is reviewed or the incident is reported.\nMonthly Performance Review\nReview each branch by the 5th working day of the following month.\nCompare Revenue, Units Sold, Customer Rating and Waste with the targets in\nbusiness_strategy.md .\nRecord status, likely cause, action, owner and due date.\nSeparate what the data shows from suspected causes that still need checking.\nRecovery and Closure\nA recovery plan states the problem, baseline, target, actions, owner and review date.\nClose it when the affected metric is Green: for monthly metrics, in the next full month's results.\nIf it has not improved, revise the plan and escalate according to the table above.\nPage 4 of 4",
+    "token_count": 173
+  }
+]

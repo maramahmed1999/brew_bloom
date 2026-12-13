@@ -1,0 +1,106 @@
+[
+  {
+    "chunk_id": "business_strategy_001_chunk_1",
+    "chunk_index": 1,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Brew & Bloom Business Strategy\nDocument type: Strategy, targets and KPI definitions\nApplies to: All Brew & Bloom branches (Cairo, Giza)\nCycle: Current cycle, reviewed monthly and reset quarterly\nData source: monthly_sales.xlsx\nRelated documents: company_profile.md (menu and prices), company_policies.md\n(actions and escalation)\nStrategic Objectives (Current Cycle)\nObjective 1: Grow Revenue\nGrow monthly revenue by at least 3.0% month over month, for the company and for each branch.\nObjective 2: Protect Branch Profitability\nKeep core-product gross margin (Latte and Americano) at 69.0% or higher in each branch.\nObjective 3: Keep Customers Satisfied\nKeep Customer Rating at 4.2 out of 5.0 or higher for each branch and product.\nObjective 4: Reduce Waste\nKeep Waste Rate at 3.0% or lower for each branch and product.",
+    "token_count": 198
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_2",
+    "chunk_index": 2,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Keep Waste Rate at 3.0% or lower for each branch and product.\nTargets & Benchmarks\nStatus Definitions\nGreen: On target.\nContinue and monitor.\nAmber: Warning.\nBranch manager writes an action note.\nRed: Action required.\nFollow escalation in company_policies.md .\nNot assessed: Required data is missing.\nDo not estimate it or treat it as zero.\nCompare unrounded values with the thresholds, then round for display.\nPage 1 of 5\nTarget Thresholds Summary\n[Table Row] Metric: Revenue growth, month over month | Green: 3.0% or higher | Amber: 0.0% to below 3.0% | Red: Below 0.0% (decline)\n[Table Row] Metric: Core gross margin | Green: 69.0% or higher | Amber: 68.0% to below 69.0% | Red: Below 68.0%",
+    "token_count": 195
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_3",
+    "chunk_index": 3,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Metric: Core gross margin | Green: 69.0% or higher | Amber: 68.0% to below 69.0% | Red: Below 68.0%\n[Table Row] Metric: Customer Rating (out of 5.0) | Green: 4.2 or higher | Amber: 4.0 to below 4.2 | Red: Below 4.0\n[Table Row] Metric: Waste Rate | Green: 3.0% or lower | Amber: Above 3.0% up to 5.0% | Red: Above 5.0%\n[Table Row] Metric: Units Sold attainment vs benchmark | Green: 100% or higher | Amber: 90% to below 100% | Red: Below 90%\nMonthly Revenue Growth Target\nRevenue target for a month = previous month's actual Revenue × 1.03.",
+    "token_count": 192
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_4",
+    "chunk_index": 4,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Revenue target for a month = previous month's actual Revenue × 1.03.\nCairo and Giza are each compared with their own previous month.\nBoth months must cover the same products and a full month of trading.\nThe first month in the data has no previous month, so growth is Not assessed.\nNote Ramadan, holidays or closures when explaining results; they do not change the\nrecorded status.\nUnits Sold Benchmarks (per branch per month)\n[Table Row] Branch: Cairo | Latte units: 2,400 | Americano units: 1,800 | Core total units: 4,200\n[Table Row] Branch: Giza | Latte units: 1,600 | Americano units: 1,200 | Core total units: 2,800\n[Table Row] Branch: Company | Latte units: 4,000 | Americano units: 3,000 | Core total units: 7,000",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_5",
+    "chunk_index": 5,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Branch: Company | Latte units: 4,000 | Americano units: 3,000 | Core total units: 7,000\nCore Revenue Reference at Standard Prices\n[Table Row] Branch: Cairo | Latte (EGP 110): EGP 264,000 | Americano (EGP 85): EGP 153,000 | Core revenue reference: EGP 417,000\n[Table Row] Branch: Giza | Latte (EGP 110): EGP 176,000 | Americano (EGP 85): EGP 102,000 | Core revenue reference: EGP 278,000\n[Table Row] Branch: Company | Latte (EGP 110): EGP 440,000 | Americano (EGP 85): EGP 255,000 | Core revenue reference: EGP 695,000\nThis reference covers Latte and Americano only.",
+    "token_count": 200
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_6",
+    "chunk_index": 6,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "This reference covers Latte and Americano only.\nIt is not a total branch revenue target and does not replace the 3.0% growth target.\nProduct Mix Goals\nLatte share of Latte + Americano units: 50% to 65% is Green; outside this range is Amber.\nSignature and seasonal share of all branch units: 20% or higher is Green; below\n20% is Amber.\nPage 2 of 5\nIf the data holds only Latte and Americano, the signature and seasonal share is Not assessed.\nWaste Thresholds\nWaste in sales data means wasted serving units (one discarded serving = one unit).\nWaste Rate decides the status.\nUnit ceilings below are monthly planning references\nat benchmark volume.\n[Table Row] Branch: Cairo | Core units benchmark: 4,200 | Monthly waste unit planning ceiling: 129 units",
+    "token_count": 180
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_7",
+    "chunk_index": 7,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Branch: Cairo | Core units benchmark: 4,200 | Monthly waste unit planning ceiling: 129 units\n[Table Row] Branch: Giza | Core units benchmark: 2,800 | Monthly waste unit planning ceiling: 86 units\nHow Waste Affects Gross Margin\nWasted servings add cost but no revenue.\n[Table Row] Product: Latte | Margin with no waste: 68.2% | Margin at 3.0% Waste Rate: 67.2% | Margin at 5.0% Waste Rate: 66.5%\n[Table Row] Product: Americano | Margin with no waste: 74.1% | Margin at 3.0% Waste Rate: 73.3% | Margin at 5.0% Waste Rate: 72.8%\nAt the benchmark mix and standard prices, core margin is about 70.4% with no waste,",
+    "token_count": 194
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_8",
+    "chunk_index": 8,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "At the benchmark mix and standard prices, core margin is about 70.4% with no waste,\n69.4% at 3.0% waste and 68.8% at 5.0% waste.\nThe 69.0% margin target applies to Latte and Americano combined.\nA Latte-only result below 69.0% is expected and is not a breach by itself.\nDiscounts reduce margin further.\nKey Performance Indicators (KPIs)\nRevenue\nDefinition: Sales value recorded for the period, net of discounts, in EGP.\nFormula: Sum of Revenue for the selected month, branch and product.\nGrowth formula: (Current month Revenue − Previous month Revenue) ÷ Previous\nmonth Revenue × 100.\nTarget: 3.0% or higher growth.\nAverage Unit Value\nDefinition: Average revenue earned per unit sold.\nFormula: Revenue ÷ Units Sold.\nUse: Detects discounting or pricing inconsistency.",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_9",
+    "chunk_index": 9,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Use: Detects discounting or pricing inconsistency.\nAssess each product separately.\nPage 3 of 5\n[Table Row] Product: Latte | Standard price: EGP 110 | Green: EGP 104.50 or higher | Amber: EGP 99.00 to below 104.50 | Red: Below EGP 99.00\n[Table Row] Product: Americano | Standard price: EGP 85 | Green: EGP 80.75 or higher | Amber: EGP 76.50 to below 80.75 | Red: Below EGP 76.50\nAverage Order Value (Revenue ÷ number of orders) is Not assessed unless order\ncounts are available.\nDo not substitute Units Sold for orders.\nCustomer Rating\nDefinition: Average guest rating on a 1.0 to 5.0 scale.\nFormula for combined rows: Sum of (Customer Rating × Units Sold) ÷ Sum of Units",
+    "token_count": 198
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_10",
+    "chunk_index": 10,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Formula for combined rows: Sum of (Customer Rating × Units Sold) ÷ Sum of Units\nSold, excluding rows with no rating.\nTarget: 4.2 or higher.\nBelow 4.0 is Red.\nWaste Units and Waste Rate\nWaste Units formula: Sum of Waste.\nWaste Rate formula: Waste Units ÷ (Units Sold + Waste Units) × 100.\nTarget: 3.0% or lower.\nAbove 5.0% is Red.\nCore Gross Margin\nFormula: (Revenue − [(Units Sold + Waste Units) × Standard unit cost]) ÷ Revenue × 100.\nStandard unit cost: Latte EGP 35; Americano EGP 22.\nCombined products: Add revenue and costs first, then calculate the percentage.\nTarget: 69.0% or higher.\nGoal Attainment %\nFor higher-is-better goals (Revenue, Units Sold, Customer Rating): Actual ÷ Target × 100.",
+    "token_count": 197
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_11",
+    "chunk_index": 11,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "For higher-is-better goals (Revenue, Units Sold, Customer Rating): Actual ÷ Target × 100.\nFor lower-is-better goals (Waste Rate): Report actual against the ceiling and the gap\nin percentage points.\nDo not divide Actual by Target.\nStatus rule: Revenue, Customer Rating and Waste use their threshold bands above, not Goal Attainment %.\nOnly Units Sold status is decided by attainment.\nPrioritization & Trade-off Rules\nOrder of Priority When Metrics Conflict\n1.\nFood safety and allergen control.\n2.\nCustomer Rating.\n3.\nWaste Rate and gross margin.\n4.\nRevenue growth.\n5.\nUnits Sold and product mix.\nStrong performance on a lower priority never cancels a Red result on a higher one.\nPage 4 of 5\nTrade-off Scenarios",
+    "token_count": 163
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_12",
+    "chunk_index": 12,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "Trade-off Scenarios\n[Table Row] Situation: Units Sold or Revenue up, Customer Rating below 4.0 | Management decision: Not a success. Pause promotions and upselling campaigns; fxi quality and service fri st.\n[Table Row] Situation: Units Sold or Revenue up, Waste Rate above 5.0% | Management decision: Do not push more volume. Correct preparation, batching and ordering fri st.\n[Table Row] Situation: Sales up, Customer Rating 4.0 to below 4.2 | Management decision: Keep normal selling; start no new promotion until the cause is addressed.\n[Table Row] Situation: Sales up, margin below 69.0% | Management decision: Check waste and discounts; withdraw unprofti able ofef rs.\n[Table Row] Situation: Sales down, Rating and Waste Green | Management decision: Targeted growth actions are allowed within the discount policy.",
+    "token_count": 188
+  },
+  {
+    "chunk_id": "business_strategy_001_chunk_13",
+    "chunk_index": 13,
+    "document_id": "business_strategy_001",
+    "document_type": "business_strategy",
+    "content": "[Table Row] Situation: Sales down, Rating and Waste Green | Management decision: Targeted growth actions are allowed within the discount policy.\n[Table Row] Situation: Waste Green, but stockouts occur | Management decision: Increase preparation or orders; low waste must not come from empty shelves.\n[Table Row] Situation: Company total Green, one branch Red | Management decision: Treat the branch as Red. Averages must not hide branch problems.\nOverall Branch Status\nRed: Any of Revenue growth, core margin, Customer Rating or Waste Rate is Red.\nAmber: No Red, but at least one of those four is Amber.\nGreen: All assessed metrics among those four are Green.\nUnits Sold, Average Unit Value and product mix explain results but do not set overall\nstatus.\nAlways list which metrics were Not assessed.\nPage 5 of 5",
+    "token_count": 172
+  }
+]
