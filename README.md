@@ -88,6 +88,12 @@ from generator import generate_answer
 
 result = generate_answer("What is the maximum discount on drinks?")
 print(result["answer"])
+
+# Search one document only
+result = generate_answer(
+    "What is Cairo's monthly Latte benchmark?",
+    document_type="business_strategy",
+)
 ```
 
 ## Configuration
